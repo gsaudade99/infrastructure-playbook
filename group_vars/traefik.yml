@@ -81,6 +81,7 @@ traefik_containers:
       - --api.insecure=false
       - --global.sendAnonymousUsage=false
       - --global.checkNewVersion=false
+      - --serversTransport.maxIdleConnsPerHost=2000
       - --entryPoints.web.address=:80
       - --entryPoints.websecure.address=:443
       - "--entryPoints.websecure.http.middlewares=rate-limit-backstop@file"
